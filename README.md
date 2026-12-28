@@ -1,16 +1,16 @@
-## Hi there 👋
+## Abel Adem
 
-<!--
-**Abeladem24/Abeladem24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science (B.S.) student at Wake Forest University, minoring in Politics & International Affairs, class of 2028. I build software at the intersection of technology and law: intellectual property, cybersecurity and technology policy.
 
-Here are some ideas to get you started:
+### Featured
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Patent Bar Quest](https://github.com/Abeladem24/patent-bar-quest-case-study)**, live at [patentbarquest.com](https://patentbarquest.com)
+An adaptive study platform for the USPTO patent bar exam. It models per-topic mastery with recency weighting and a forgetting curve, ranks topics with a transparent weighted score, and fits a personal plan into each learner's real schedule. The scheduling engine is open and tested in CI.
+Next.js · Supabase (Postgres, row-level security) · Vercel · Resend · Node test runner
+
+**[IPGuard](https://github.com/Abeladem24/IPGuard)**
+A platform that flags intellectual-property assignment clauses in employment contracts.
+
+### Interests
+
+Patent and IP law · cybersecurity and governance, risk and compliance · technology policy · full-stack development
