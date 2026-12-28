@@ -10,9 +10,6 @@ An adaptive study platform for the USPTO patent bar exam. It models per-topic ma
 
 *Next.js · Supabase (Postgres, row-level security) · Vercel · Resend · Node test runner*
 
-**[IPGuard](https://github.com/Abeladem24/IPGuard)**
-
-A platform that flags intellectual-property assignment clauses in employment contracts.
 
 ### Interests
 
